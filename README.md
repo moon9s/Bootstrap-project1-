@@ -1,8 +1,4 @@
-<img width="1273" height="661" alt="Screenshot 2026-02-12 171350" src="https://github.com/user-attachments/assets/3bd7474c-88db-42d8-ac9a-780ad09a653e" />
 
-
-
-Sogand Mohebi <moonishere.9s@gmail.com>
 
 🚀 My First Bootstrap Project
 
