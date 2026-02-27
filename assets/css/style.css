@@ -1,0 +1,175 @@
+body,
+button,
+input {
+  font-family: sans-serif;
+}
+
+* {
+  min-width: 0;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+html,
+body {
+  max-width: 100%;
+}
+
+.width-offcanvas {
+  width: 300px !important;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.icon-width {
+  width: 50px;
+  height: 50px;
+}
+
+@font-face {
+  font-family: "sans-serif";
+  src: url(../font/WorkSans-Regular.ttf);
+}
+
+body {
+  font-family: "sans-serif" !important;
+}
+
+.video-1 {
+  pointer-events: none;
+}
+
+@media screen and (min-width: 992px) {
+  .flex-img {
+    width: 1100px;
+    height: 1400px;
+  }
+
+  .flex-img1 {
+    width: 1000px;
+    height: 600px;
+    margin-left: 50px;
+  }
+
+  .flex-ax {
+    margin-left: 300px;
+  }
+
+  .flex-img3 {
+    width: 1200px;
+    margin-top: 50px;
+    margin-left: 20px;
+  }
+
+  .flex-img8 {
+    width: 1000px;
+  }
+
+  .width-1 {
+    width: 1000px;
+    margin-top: 60px;
+  }
+
+  .width-2 {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .flex-img4 {
+    margin-left: px;
+    width: 600px;
+  }
+
+  .flex-img13 {
+    margin-right: 200px;
+    width: 600px;
+  }
+
+  .flex-img5 {
+    margin-left: 100px;
+  }
+
+  .no-wrap {
+    white-space: nowrap;
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+
+  .flex-img20 {
+    margin-right: 300px;
+    width: 800px;
+  }
+
+  .w-end {
+    height: 500px;
+  }
+
+  .img-1 {
+    margin-left: 800px;
+  }
+
+  .mt-css {
+    margin-top: 200px;
+  }
+
+  .flex-img6 {
+    width: 1500px;
+    margin-top: 50px;
+    margin-left: 10px;
+    height: 910px;
+  }
+
+  .flex-img7 {
+    margin-left: 300px;
+  }
+}
+
+@media screen and (max-width: 575px) {
+  .year {
+    display: flex;
+  }
+
+  .year-1 {
+    margin-right: 300px;
+    margin-left: 10px;
+  }
+
+  .year-2 {
+    margin-left: 10px;
+  }
+
+  .mobile-1 {
+    margin-left: 10px;
+  }
+}
+
+.mt-25 {
+  margin-top: 100px;
+}
+
+.right {
+  margin-left: 200px;
+}
+
+
+.flex-fix1{
+  min-width:0;
+}
+
+
+@media (max-width: 991px) {
+  .flex-img1,
+  .flex-img3,
+  .flex-img4,
+  .flex-img5,
+  .flex5 {
+    width: 100% !important;
+  }
+}
